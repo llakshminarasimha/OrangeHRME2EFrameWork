@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Project">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.qa.orangehrm.testcases.AddCandidateDetailsTest"/>
+      <class name="com.qa.orangehrm.testcases.DashboardTest"/>
+      <class name="com.qa.orangehrm.testcases.LoginTest"/>
+      <class name="com.qa.orangehrm.testcases.PIMPageTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Project -->
